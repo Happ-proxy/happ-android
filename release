@@ -10,14 +10,14 @@
     "block": [
     ],
     "beta": {
-      "version": "4.13.0",
-      "link": "https://github.com/Happ-proxy/happ-android/releases/download/4.13.0/Happ_beta.apk",
-      "details": "-Updated UX/UI for VPN Settings & Excluded Routes screens\n-Improved text display options\n-Added basic subscriptions' User-Agent input validation\n-Fixed numbers formatting during export url generation\n-Fixed fragment export\n-Fixed statistics proxy speed calculation\n-Fixed several cases of subscriptions updates synchronization",
+      "version": "4.14.0",
+      "link": "https://github.com/Happ-proxy/happ-android/releases/download/4.14.0/Happ_beta.apk",
+      "details": "-Subscription settings restructure & individual ping settings\n-Fixed application updates installation on app open",
       "update": {
         "nowarn": "4.100.1",
-        "warnonce": "4.13.1",
-        "warnweek": "4.13.1",
-        "warnalways": "4.13.1",
+        "warnonce": "4.14.1",
+        "warnweek": "4.14.1",
+        "warnalways": "4.14.1",
         "updateonly": "3.26.2"
       }
     },
